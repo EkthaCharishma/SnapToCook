@@ -31,7 +31,7 @@ SnapToCook/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/AkshithaPaidi/SnapToCook.git
+git clone https://github.com/EkthaCharishma/SnapToCook.git
 cd SnapToCook
 ```
 
